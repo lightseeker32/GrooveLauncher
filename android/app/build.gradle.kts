@@ -8,7 +8,7 @@ android {
 
     defaultConfig {
         applicationId = "web.bmdominatezz.gravy"
-        minSdk = 23
+        minSdk = 24
         targetSdk = 34
         versionCode = 42
         versionName = "0.4.2-beta.4"
