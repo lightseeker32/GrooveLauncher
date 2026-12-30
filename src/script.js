@@ -1,5 +1,5 @@
 import GrooveMock from "./scripts/GrooveMock.js";
-
+import "./scripts/liveTiles.js";
 const GrooveMockInstance = !window.Groove
 window.GrooveMockInstance = GrooveMockInstance
 if (GrooveMockInstance) {
